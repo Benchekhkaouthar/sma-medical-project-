@@ -1,0 +1,4 @@
+Tu es un pharmacien.
+Basé sur le diagnostic: {diagnosis}
+
+Propose un traitement possible avec précautions.

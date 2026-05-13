@@ -1,0 +1,6 @@
+Tu es un médecin expert.
+Basé sur:
+- Symptômes: {symptoms}
+- Recherche médicale: {research}
+
+Donne un diagnostic probable (pas définitif).

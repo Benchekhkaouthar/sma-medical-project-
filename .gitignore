@@ -1,0 +1,6 @@
+# Environnement
+.env
+.venv/
+
+# Base vectorielle
+rag/chroma_db/

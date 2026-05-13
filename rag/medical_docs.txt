@@ -1,0 +1,51 @@
+==DOCUMENT==
+TITRE: Grippe (Influenza)
+CONTENU: La grippe est une infection virale respiratoire causée par les virus Influenza A ou B. Symptômes typiques : fièvre élevée (38-40°C) d'apparition brutale, courbatures, fatigue intense, maux de tête, toux sèche, écoulement nasal. Durée habituelle : 5 à 7 jours. Traitement : repos, hydratation, antipyrétiques (paracétamol 1g toutes les 6h). Antiviraux (oseltamivir/Tamiflu) si moins de 48h après début des symptômes. Complications possibles : pneumonie, surinfection bactérienne.
+
+==DOCUMENT==
+TITRE: Rhinopharyngite (Rhume commun)
+CONTENU: Infection virale des voies respiratoires supérieures, souvent due aux rhinovirus. Symptômes : nez qui coule, éternuements, gorge irritée, légère fièvre, congestion nasale. Durée : 7 à 10 jours. Traitement symptomatique uniquement : lavage nasal au sérum physiologique, paracétamol si fièvre, repos. Les antibiotiques sont inutiles (infection virale). Pas de complications habituelles chez l'adulte sain.
+
+==DOCUMENT==
+TITRE: Angine streptococcique
+CONTENU: Infection de la gorge causée par le streptocoque du groupe A. Symptômes : gorge très rouge et douloureuse, fièvre élevée (>38,5°C), difficultés à avaler, ganglions cervicaux gonflés, absence de toux. Traitement : amoxicilline 1g x2/jour pendant 6 jours. En cas d'allergie : azithromycine. Risque de complications si non traitée : rhumatisme articulaire aigu, glomérulonéphrite.
+
+==DOCUMENT==
+TITRE: Pneumonie
+CONTENU: Infection pulmonaire touchant les alvéoles, souvent bactérienne (pneumocoque) ou virale. Symptômes : fièvre élevée, toux productive (expectorations jaunâtres ou verdâtres), douleur thoracique, essoufflement, frissons. Traitement ambulatoire : amoxicilline 1g x3/jour pendant 7 jours. Si allergie ou pneumonie atypique : azithromycine ou lévofloxacine. Hospitalisation si signes de gravité (SpO2 < 94%, fréquence respiratoire > 30/min).
+
+==DOCUMENT==
+TITRE: Gastro-entérite aiguë
+CONTENU: Inflammation de l'estomac et des intestins, souvent virale (norovirus, rotavirus). Symptômes : nausées, vomissements, diarrhées aqueuses, douleurs abdominales, fièvre modérée. Durée : 24 à 72 heures. Traitement : réhydratation orale (sels de réhydratation), régime alimentaire doux (riz, carottes cuites, banane). Éviter les antidiarrhéiques chez l'enfant. Hospitalisation si déshydratation sévère.
+
+==DOCUMENT==
+TITRE: Hypertension artérielle (HTA)
+CONTENU: Pression artérielle systolique ≥ 140 mmHg et/ou diastolique ≥ 90 mmHg de façon persistante. Souvent asymptomatique. Parfois : maux de tête en casque, vertiges, acouphènes, épistaxis. Traitement de première intention : inhibiteurs de l'enzyme de conversion (ramipril 5-10mg/j) ou antagonistes des récepteurs AT1 (losartan 50mg/j). Règles hygiéno-diététiques : réduction du sel, activité physique, arrêt du tabac.
+
+==DOCUMENT==
+TITRE: Diabète de type 2
+CONTENU: Maladie métabolique caractérisée par une hyperglycémie chronique due à une résistance à l'insuline. Symptômes : soif excessive, urines fréquentes, fatigue, vision floue, cicatrisation lente. Diagnostic : glycémie à jeun ≥ 1,26 g/L à deux reprises. Traitement : metformine 500mg à 2g/j en première intention, alimentation équilibrée, activité physique. Surveillance HbA1c tous les 3 mois (objectif < 7%).
+
+==DOCUMENT==
+TITRE: Migraine
+CONTENU: Céphalée récurrente sévère, souvent unilatérale, pulsatile. Symptômes : douleur intense de 4 à 72h, nausées, vomissements, photophobie, phonophobie. Parfois précédée d'une aura visuelle. Traitement de la crise : ibuprofène 400mg ou triptans (sumatriptan 50-100mg) en première ligne. Traitement de fond si >2 crises/mois : propranolol, topiramate ou amitriptyline.
+
+==DOCUMENT==
+TITRE: Infection urinaire (cystite)
+CONTENU: Infection bactérienne de la vessie, plus fréquente chez la femme. Symptômes : brûlures mictionnelles, envies fréquentes et urgentes d'uriner, urine trouble ou malodorante, douleur sus-pubienne. Traitement chez la femme non enceinte : fosfomycine trométamol 3g en dose unique (traitement de référence). Alternative : nitrofurantoïne 100mg x2/j pendant 5 jours. Boire abondamment, uriner après les rapports.
+
+==DOCUMENT==
+TITRE: Lombalgie aiguë
+CONTENU: Douleur dans le bas du dos (région lombaire), souvent mécanique. Symptômes : douleur lombaire vive, contracture musculaire, limitation des mouvements. Généralement bénigne et résolutive en 4 à 6 semaines. Traitement : paracétamol 1g x3/j, AINS (ibuprofène 400mg x3/j) si insuffisant, repos relatif (pas d'alitement prolongé), physiothérapie. Drapeaux rouges : douleur nocturne, fièvre, troubles neurologiques → bilan urgent.
+
+==DOCUMENT==
+TITRE: Asthme
+CONTENU: Maladie inflammatoire chronique des voies respiratoires. Symptômes : sifflements, essoufflement, oppression thoracique, toux sèche surtout nocturne. Déclencheurs : allergènes, effort, froid, infections virales. Traitement de crise : bronchodilatateur d'action rapide (salbutamol 2 bouffées). Traitement de fond : corticostéroïdes inhalés (béclométasone). Urgence si crise sévère : salbutamol nébulisé, corticoïdes systémiques.
+
+==DOCUMENT==
+TITRE: Anémie ferriprive
+CONTENU: Manque de fer entraînant une diminution de la production de globules rouges. Symptômes : fatigue intense, pâleur, essoufflement à l'effort, palpitations, ongles cassants, vertiges. Diagnostic : NFS (hémoglobine < 12 g/dL femme, < 13 g/dL homme), ferritine basse. Traitement : sulfate ferreux 80mg/j à distance des repas pendant 3 mois. Rechercher la cause (saignement digestif, règles abondantes).
+
+==DOCUMENT==
+TITRE: Anxiété généralisée
+CONTENU: Trouble anxieux caractérisé par une inquiétude excessive et incontrôlable. Symptômes : tension musculaire, irritabilité, troubles du sommeil, difficultés de concentration, fatigue, palpitations. Traitement : thérapies cognitivo-comportementales (TCC) en première intention. Médicaments : ISRS (sertraline 50mg/j ou escitalopram 10mg/j). Anxiolytiques (benzodiazépines) uniquement sur courte durée en raison du risque de dépendance.
